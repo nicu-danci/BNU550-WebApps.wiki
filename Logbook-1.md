@@ -8,6 +8,15 @@
 5. What is a pull request
 6. What is an Issue
 
+1. Git is the most popular version control system. Free-to-use, open-source, scalable
+
+**____Git is free and open source software for distributed version control: tracking changes in any set of files, usually used for coordinating work among programmers collaboratively developing source code during software development____**
+
+**____Git is free and open source software for distributed version control: tracking changes in any set of files, usually used for coordinating work among programmers collaboratively developing source code during software development____**
+
+2.
+
+
 [INSERT ANSWER HERE]
 
 ## Question 2 (2 marks) – Explain what code “minification” is and why it is useful. 
