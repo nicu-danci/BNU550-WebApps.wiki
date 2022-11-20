@@ -148,3 +148,22 @@ Models hold application data. They’re usually structs or simple classes. Views
 It’s very similar to Model-View-Controller (MVC). Note that the class diagram at the top of this page includes a view controller; view controllers do exist in MVVM, but their role is minimized.
 
 MVVM pattern in Razor Pages has the code-behind as the ViewModel and is tightly coupled with the web logic with OnGet and OnPost methods, (Greene, 2021).
+
+
+References
+
+Bacingar, T. (2015). What is Bootstrap? A Short Bootstrap Tutorial on the What, Why, and How. [online] Toptal Engineering Blog. Available at: https://www.toptal.com/front-end/what-is-bootstrap-a-short-tutorial-on-the-what-why-and-how [Accessed 21 Oct. 2021].
+
+Baquero, R. (2021). ASP.NET Login and Registration using Identity. [online] FreeCode Spot. Available at: https://www.freecodespot.com/blog/asp-net-core-identity/ [Accessed 21 Oct. 2021].
+
+GitHub (2021). About issues. [online] GitHub Docs. Available at: https://docs.github.com/en/issues/tracking-your-work-with-issues/about-issues [Accessed 21 Oct. 2021].
+
+Greene, J. (2021). Design Patterns by Tutorials, Chapter 3: Model-View-Controller Pattern. [online] raywenderlich.com. Available at: https://www.raywenderlich.com/books/design-patterns-by-tutorials/v3.0/chapters/3-model-view-controller-pattern [Accessed 21 Oct. 2021].
+
+Imperva (2019). What is Minification | Why minify JS, HTML, CSS files | CDN Guide | Imperva. [online] Learning Center. Available at: https://www.imperva.com/learn/performance/minification/ [Accessed 21 Oct. 2021].
+
+mijacobs (2021). What is Git? - Azure DevOps. [online] docs.microsoft.com. Available at: https://docs.microsoft.com/en-us/devops/develop/git/what-is-git [Accessed 21 Oct. 2021].
+
+M.O., Jacob Thornton, and Bootstrap (2020). Grid system. [online] getbootstrap.com. Available at: https://getbootstrap.com/docs/4.0/layout/grid/ [Accessed 21 Oct. 2021].
+
+Rick-Anderson (2021a). Overview of ASP.NET Core Security. [online] docs.microsoft.com. Available at: https://docs.microsoft.com/en-us/aspnet/core/security/?view=aspnetcore-5.0 [Accessed 21 Oct. 2021].
