@@ -23,6 +23,7 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 ## Question 3 (2 markS)
 
 Explain the difference between client-side code and server-side code.
+
 Client-Side Technology is downloaded to the client machine and executed by the client browser using HTML and formatting languages i.e. CSS. This allows the user to see an interface and navigate. An example of a client-side scripting language is JavaScript.
 
 Server-Side code or scripting is executed on a server and provides connectivity to the database. It implements the system's business logic and generates dynamic web pages. Examples of these languages are PHP, and Python.
