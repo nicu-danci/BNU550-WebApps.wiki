@@ -12,7 +12,7 @@ is entered.
 
 
 <br>
- ## Initial homepage <br>
+ <b>Initial homepage</b> <br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/home.jpg" width="900"/> <br> <br>
 ##  **Name validation** <br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/nameCheck.jpg" width="900"/><br><br>
