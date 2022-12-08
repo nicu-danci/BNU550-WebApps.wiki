@@ -11,7 +11,7 @@ is entered.
 *[INSERT A LINK TO YOUR GITHUB CODE HERE]* 
 ## [**Link to GitHub repository**](
 https://github.com/nicu-danci/RazorCurrencyConverter)
-## [**Code for Index.cshtml**](https://github.com/nicu-danci/RazorCurrencyConverter)
+## [**Link to GitHub repository**](https://github.com/nicu-danci/RazorCurrencyConverter)
 
 
 https://github.com/nicu-danci/RazorCurrencyConverter
