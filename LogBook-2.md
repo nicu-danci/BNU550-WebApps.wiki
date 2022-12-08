@@ -11,7 +11,7 @@ is entered.
 ## [**Link to GitHub repository**](https://github.com/nicu-danci/RazorCurrencyConverter)
 
 
-<br><br>
+<br>
 ##  **Initial homepage**<br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/home.jpg" width="900"/> <br> <br>
 ##  **Name validation** <br>
