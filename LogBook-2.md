@@ -14,11 +14,11 @@ is entered.
 <br>
  <b>Initial homepage</b> <br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/home.jpg" width="900"/> <br> <br>
-##  **Name validation** <br>
+<b>Name validation<b> <br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/nameCheck.jpg" width="900"/><br><br>
-## **Email validation**<br>
+<b>Email validation<b><br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/emailCheck.jpg" width="900"/><br><br>
-## **Successful message and name displayed**<br>
+<b>Successful message and name displayed<b><br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/success.jpg" width="900"/><br><br>
 
 
