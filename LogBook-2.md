@@ -16,7 +16,7 @@ is entered.
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/home.jpg" width="900"/> <br> <br>
 ### **Name validation** <br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/nameCheck.jpg" width="900"/><br><br>
-**Email validation**<br>
+## **Email validation**<br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/emailCheck.jpg" width="900"/><br><br>
 **Successful message and name displayed**<br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/success.jpg" width="900"/><br><br>
