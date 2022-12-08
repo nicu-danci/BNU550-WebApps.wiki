@@ -13,16 +13,16 @@ is entered.
 
 
 <br><br>
-**Initial homepage**
+**Initial homepage**<br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/home.jpg" width="900"/> <br> <br>
-**Name validation ** 
+**Name validation** <br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/nameCheck.jpg" width="900"/><br><br>
-**Email validation**
+**Email validation**<br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/emailCheck.jpg" width="900"/><br><br>
-**Successful message and name displayed**
+**Successful message and name displayed**<br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/success.jpg" width="900"/><br><br>
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+
 
 
 ## Task 2 (4 marks)
