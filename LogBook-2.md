@@ -12,7 +12,7 @@ is entered.
 
 
 <br>
- <b>Initial homepage</b> <br>
+ <b>Initial page</b> <br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/home.jpg" width="900"/> <br> <br>
 <b>Name validation<b> <br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/nameCheck.jpg" width="900"/><br><br>
@@ -27,8 +27,18 @@ is entered.
 ## Task 2 (4 marks)
 
 Implement a simple currency convertor script using Razor Pages.  You may hard-code the exchange rate into the script. 
+<BR><BR>
+## [**Link to GitHub repository**](https://github.com/nicu-danci/RazorCurrencyConverter)
+<br><br>
+<b>Initial page</b> <br>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/ccHome.jpg" width="900"/><br><br>
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]*
+<b>Positive number check</b> <br>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/posituveNumber.jpg" width="900"/><br><br>
+
+<b>Successful mesage display</b> <br>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/ccSuccess.jpg" width="900"/><br><br>
+
 
 *[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
 
