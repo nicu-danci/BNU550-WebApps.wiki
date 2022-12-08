@@ -8,11 +8,16 @@ Make sure that your form can only accept a valid email address, and displays a s
 is entered. 
 
 
-*[INSERT A LINK TO YOUR GITHUB CODE HERE]* <br>
+*[INSERT A LINK TO YOUR GITHUB CODE HERE]* 
+## [**Link to GitHub repository**](
+https://github.com/nicu-danci/RazorCurrencyConverter)
+
+https://github.com/nicu-danci/RazorCurrencyConverter
+<br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/home.jpg" width="900"/> <br>   
-<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/nameCheck.jpg" width="700"/><br>
-<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/emailCheck.jpg" width="700"/><br>
-<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/success.jpg" width="700"/><br>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/nameCheck.jpg" width="900"/><br>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/emailCheck.jpg" width="900"/><br>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/success.jpg" width="900"/><br>
 
 *[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
 
