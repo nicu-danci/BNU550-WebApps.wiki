@@ -33,10 +33,10 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 <b>Initial page</b> <br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/ccHome.jpg" width="900"/><br><br>
 
-<b>Positive number check</b> <br>
+<b>Positive number check and appropriate message displayed</b> <br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/posituveNumber.jpg" width="900"/><br><br>
 
-<b>Successful mesage display</b> <br>
+<b>Successful message displayed</b> <br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/ccSuccess.jpg" width="900"/><br><br>
 
 
