@@ -9,10 +9,10 @@ is entered.
 
 
 *[INSERT A LINK TO YOUR GITHUB CODE HERE]* 
-<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/home.jpg" width="300"/>    
-<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/nameCheck.jpg" width="300"/>
-<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/emailCheck.jpg" width="300"/>
-<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/success.jpg" width="300"/>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/home.jpg" width="300"/> <br>   
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/nameCheck.jpg" width="300"/><br>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/emailCheck.jpg" width="300"/><br>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/success.jpg" width="300"/><br>
 
 *[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
 
