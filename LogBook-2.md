@@ -12,14 +12,16 @@ is entered.
 ***
  
 ## [**Link to GitHub repository**](https://github.com/nicu-danci/RazorCurrencyConverter)
-## [**Link to GitHub repository**](https://github.com/nicu-danci/RazorCurrencyConverter)
 
 
-https://github.com/nicu-danci/RazorCurrencyConverter
 <br>
-<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/home.jpg" width="900"/> <br>   
+Initial homepage
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/home.jpg" width="900"/> <br> 
+Name validation  
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/nameCheck.jpg" width="900"/><br>
+Email validation
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/emailCheck.jpg" width="900"/><br>
+Successful message and name displayed
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/success.jpg" width="900"/><br>
 
 *[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
