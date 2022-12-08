@@ -7,22 +7,20 @@ Create a simple Razor Pages script which lets a user enter their name and email 
 Make sure that your form can only accept a valid email address, and displays a suitable error message if no name
 is entered. 
 
-*
-**
 ***
  
 ## [**Link to GitHub repository**](https://github.com/nicu-danci/RazorCurrencyConverter)
 
 
-<br>
-Initial homepage
-<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/home.jpg" width="900"/> <br> 
-Name validation  
-<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/nameCheck.jpg" width="900"/><br>
-Email validation
-<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/emailCheck.jpg" width="900"/><br>
-Successful message and name displayed
-<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/success.jpg" width="900"/><br>
+<br><br>
+**Initial homepage**
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/home.jpg" width="900"/> <br> <br>
+**Name validation ** 
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/nameCheck.jpg" width="900"/><br><br>
+**Email validation**
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/emailCheck.jpg" width="900"/><br><br>
+**Successful message and name displayed**
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/success.jpg" width="900"/><br><br>
 
 *[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
 
