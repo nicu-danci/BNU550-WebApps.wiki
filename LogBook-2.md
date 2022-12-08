@@ -14,7 +14,7 @@ is entered.
 <br><br>
 ## # **Initial homepage**<br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/home.jpg" width="900"/> <br> <br>
-**Name validation** <br>
+### **Name validation** <br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/nameCheck.jpg" width="900"/><br><br>
 **Email validation**<br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/emailCheck.jpg" width="900"/><br><br>
