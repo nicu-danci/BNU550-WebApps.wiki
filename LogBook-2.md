@@ -40,7 +40,7 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/ccSuccess.jpg" width="900"/><br><br>
 
 
-*[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]*
+
 
 ## Question 3 (2 markS)
 
