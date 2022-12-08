@@ -9,7 +9,7 @@ is entered.
 
 
 *[INSERT A LINK TO YOUR GITHUB CODE HERE]* <br>
-<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/home.jpg" width="700"/> <br>   
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/home.jpg" width="900"/> <br>   
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/nameCheck.jpg" width="700"/><br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/emailCheck.jpg" width="700"/><br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/success.jpg" width="700"/><br>
