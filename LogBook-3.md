@@ -106,7 +106,7 @@ Screenshot your code and working UI where appropriate
 
 <br>
  <b>Students list</b> <br>
-<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/mvpContoso2.jpg" width="900"/> <br> <br>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/mvcContoso2.jpg" width="900"/> <br> <br>
 
 ## Question 5 (1 mark)
 
