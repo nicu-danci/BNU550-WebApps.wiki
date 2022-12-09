@@ -49,11 +49,11 @@ Screenshot your code and working UI where appropriate
 
 <br>
  <b>Home page</b> <br>
-<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/MCVMovies.jpg" width="900"/> <br> <br>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/MCVmovies.jpg" width="900"/> <br> <br>
 
 <br>
  <b>Movie list</b> <br>
-<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/MCVMovies2.jpg" width="900"/> <br> <br>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/MCVmovies2.jpg" width="900"/> <br> <br>
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
