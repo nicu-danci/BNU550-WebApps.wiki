@@ -2,9 +2,19 @@
 
 ## Question 1 (4 marks) Blazor
  
-Research and explain two advantages of using Blazor over ASP.NET MVC or Razor Pages
+Research and explain two advantages of using Blazor over ASP.NET MVC or Razor Pages<br><br>
 
-[INSERT ANSWER HERE]
+Microsoft's Blazor framework is a popular tool for running.NET code directly in a web browser. With Blazor, all code is written in C# and JavaScript is not required or limited in use as a secondary technology as  Blazor components must be utilised for this, and certain libraries may not yet have been migrated to Blazor, so there could still be some Javascript to tackle. The data binding, utilising the.NET ecosystem's frameworks, and taking use of.efficiency, NET's dependability, and security are benefits. Additional advantages relate to the consistency of productivity between Windows, Linux, and macOS when using a programming environment like Visual Studio or Visual <br> <br>
+
+ 
+
+Referances:
+
+https://stackoverflow.com/questions/66301916/asp-net-core-blazor-vs-net-core-mvc-with-razor
+
+https://learn.microsoft.com/en-us/aspnet/core/blazor/?view=aspnetcore-7.0
+
+
 
 ## Task 2 (16 marks) – Blazor Components
 
