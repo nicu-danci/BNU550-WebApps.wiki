@@ -76,9 +76,5 @@ Migrations:
 
 [INSERT SCREENSHOTS FOR EACH POINT ABOVE]
 
-References
 
-Lock, A. (2020). Preventing mass assignment or over posting with Razor Pages in ASP.NET Core. [online] Andrew Lock | .NET Escapades. Available at: https://andrewlock.net/preventing-mass-assignment-or-over-posting-with-razor-pages-in-asp-net-core/ [Accessed 15 Oct. 2021].
-
-Rick-Anderson (2021). Tutorial: Implement CRUD Functionality - ASP.NET MVC with EF Core. [online] docs.microsoft.com. Available at: https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/crud?view=aspnetcore-5.0 [Accessed 15 Oct. 2021].
 
