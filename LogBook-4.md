@@ -1,15 +1,12 @@
 # CO550 LogBook 4 (20%)
 ## Question 1 (4 marks) Scaffolding
  
-Research and explain what ASP.NET Scaffolding is and why it is useful
+Research and explain what ASP.NET Scaffolding is and why it is useful<br><br>
+Many MVC frameworks, including [ASP.NET](http://asp.net/), employ the scaffolding approach to efficiently produce code for fundamental CRUD (create, read, update, and delete) activities against your database. The automatically produced code can be further edited or customised as needed. 
 
-Scaffolding is a technique used by many MVC frameworks like ASP.NET, to generate code for basic CRUD (create, read, update, and delete) operations against your database effectively. Further you can edit or customize this auto generated code according to your need.
+Similar to how scaffolding is used in [ASP.NET](http://asp.net/) Core, this method generates code at design time to support a variety of application scenarios when using Entity Framework Core. 
 
-Similarly in ASP.NET Core scaffolding is a technique used to generate code at design time to support a number of common application scenarios when working with Entity Framework Core. The code generation tool is available as a NuGet package.
-
-Scaffolding consists of page templates, entity page templates, field page templates, and filter templates. These templates are called Scaffold templates and allow you to quickly build a functional data-driven Website.
-
-[INSERT ANSWER HERE]
+Page templates, entity page templates, field page templates, and filter templates make up scaffolding. These templates, which are also known as scaffold templates, let you create a useful data-driven website rapidly.
 
 ## Task 2 (8 marks) – Showing Related Data
 
