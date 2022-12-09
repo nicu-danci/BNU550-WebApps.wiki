@@ -20,15 +20,11 @@ their enrolled course details on the one page/view
 
 ## Question 3 (4 marks) Overposting
 
-Explain what over posting is and how to protect against it.
+Explain what over posting is and how to protect against it.<br><br>
 
-Overposting is when a post to a Secret form value occurs. This is unwanted as you don't want the web page to set the Secret property. This could be done by a hacker using a tool such as fiddler. Without the Bind attribute limiting the fields that the model binder uses when it creates an instance, the model binder would pick up on that/a Secret value and use it to create the instance which the hacker specified.
-
-This would then update the field in your database to something unwanted. This unwanted data can be used to modify state on the server. For example, a malicious user can set an IsAdmin field to true, even though you didn't render a form field for it. The model binder will dutifully bind the value to the request.
-
-We use the Bind attribute protects against over-posting in create scenarios. The Bind attribute limits the fields that the model binder uses when it creates an instance. You can prevent overposting in edit scenarios by reading the entity from the database first and then calling TryUpdateModel, passing in an explicit allowed properties list. (Lock, 2020)
-
-An alternative way to prevent overposting that's preferred by many developers is to use view models rather than entity classes with model binding. Include only the properties you want to update in the view model. (Rick-Anderson, 2021)
+Overposting happens when a hacking event includes a post to a secret form value. Without the Bind feature restricting the fields that the model binder uses when it produces an instance, attackers can use tools like fiddler to establish a secret property. The model binder would then pick up on the secret value and utilise it to construct the instance that the attacker indicated. The database field would then be updated with unauthorized information, which may be exploited to change the server's status. An IsAdmin field, for instance, can be changed to true by a malicious attacker even though a form field for it wasn't shown. The value will be bound to the request by the model binder.
+In creation scenarios, the Bind property is utilised to prevent overposting.  When generating an instance, the model binder is restricted in what fields it may utilise by the Bind property. In edit cases, overposting may be avoided by reading the object from the database first, then executing TryUpdateModel while supplying an explicit list of acceptable properties. 
+to avoid overpositng, many developers prefer to utilise view models instead of entity classes with model binding which contain just the attributes needed to update in the schematic. 
 
 ## Task 4 (20 marks) – Sort, Filter, Paging and Group
 
