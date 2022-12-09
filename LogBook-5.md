@@ -33,7 +33,7 @@ You may use Products the same as those used in your team project.
 
 [INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOTS HERE]
 
-NOT WORKING. 
+Just started the project. It doesn't work. 
 
 ## [**Link to GitHub repository**](https://github.com/nicu-danci/BlazorComponents)
 
