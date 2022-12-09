@@ -24,7 +24,7 @@ their enrolled course details on the one page/view
  <b>Student details</b> <br>
 <img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/rzpContoso3.jpg" width="900"/> <br> <br>
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOT HERE]
+
 
 ## Question 3 (4 marks) Overposting
 
@@ -45,7 +45,12 @@ Provide evidence for the following in the form of screenshots:
 -	Paging the student results
 -	Student statistics page
 
-[INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT SCREENSHOTS HERE]
+## [**Link to GitHub repository RazorPages**](https://github.com/nicu-danci/RazorPagesContosoUniversity)
+
+
+<br>
+ <b>Search by name</b> <br>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/search.jpg" width="900"/> <br> <br>
 
 ## Task 5 (20 marks) – Tutorial Work
 
