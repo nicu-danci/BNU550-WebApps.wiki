@@ -112,9 +112,9 @@ Screenshot your code and working UI where appropriate
 
 Explain one benefit of using the Entity Framework (EF) approach instead of direct database querying?
 
-Entity Framework helps to reduce development time and development cost. It provides auto-generated code and allows developers to visually design models and mapping of databases. It allows easy mapping of Business Objects. It helps to perform fast CRUD operations in .NET Applications, which direct database querying does not have. ParTech Media (2020)
+Entity Framework aids in cutting down on both development time and cost. It offers auto-generated code and enables database mapping and model construction for developers, as well as making business object mapping simpler. Direct database querying lacks the ability to execute quick CRUD activities, which is a benefit of.NET application.
 
-[INSERT ANSWER HERE]
+
 
 ## Question 6 (6 marks)
 
@@ -123,23 +123,12 @@ Research the following concepts and explain in your own words what they are and 
 - Model First
 - Code First
 
-• Database First
+The database first concept allows the use of Entity Framework (EF). By creating a data model from the classes and characteristics that correspond to actual database objects like tables and columns, EF Designer creates an interface.
 
-Database first allows you to use Entity Framework (EF). EF designer provides an interface by generating a data model from the classes and properties which correspond to existing database objects such as tables and columns.
+Creating a model first in an edmx. File using EF enables the file to store the model and mapping information. This works if there's no database created by having the EF designer generate statements to create the database.
 
-• Model First
+By initially defining classes and attributes that correspond to the tables and columns, code-first migrations automate the process of building the database. Migrations allow the synchronisation of database schema changes as the data model changes. The best approach for new developments is to code first. EF designer only works with Database First and Model First and depending on the project, it may be better suited to avoid Entity Framework designer (code first). 
 
-Creating a model first in an edmx. File using EF. This file stores model and mapping information. This works if you don’t have a database yet. The EF designer generates statements to create the database.
-
-• Code First
-
-Code your own classes and properties first that correspond to tables and columns. You can use your code to create the database using code first migrations to automate the process producing the database. Migrations also allow you to update the synchronisation of your database schema changes when your data model changes. You can choose code first for new development unless you want to use a graphical designer to model database objects and relationships.
-
-EF designer only works with Database First and Model First. Project dependent, it may be better suited to avoid Entity Framework designer (code first). This could be if you need more control of your project/ database. (ajcvickers, 2020)
-
-(Reference: https://msdn.microsoft.com/en-us/library/ms178359.aspx#dbfmfcf)
-
-[INSERT ANSWER HERE]
 
 ## Question 7 (2 mark): 
 
@@ -147,13 +136,6 @@ Which of the approaches in question 3 are we using in the ASP.NET Razor Pages tu
 
 In ASP.NET Razor pages we are writing our code first and implementing EF to create the database from our code. 
 
-[INSERT ANSWER HERE]
 
 
-***
 
-References
-
-ajcvickers (2020). Creating a Model - EF6. [online] docs.microsoft.com. Available at: https://docs.microsoft.com/en-us/ef/ef6/modeling/ [Accessed 20 Oct. 2021].
-
-ParTech Media (2020). Introduction to Entity Framework. [online] [www.partech.nl](http://www.partech.nl/). Available at: https://www.partech.nl/nl/publicaties/2020/11/introduction-to-entity-framework# [Accessed 20 Oct. 2021].
