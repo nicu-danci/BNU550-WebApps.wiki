@@ -46,9 +46,16 @@ Provide suitable evidence in the form of screenshots that you have:
 4. Added your three favourite movies
 
 Screenshot your code and working UI where appropriate
+## [**Link to GitHub repository**](https://github.com/nicu-danci/MvcMovie)
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+
+<br>
+ <b>Home page</b> <br>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/MCVMovies.jpg" width="900"/> <br> <br>
+
+<br>
+ <b>Movie list</b> <br>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/MCVMovies2.jpg" width="900"/> <br> <br>
 
 ## Task 3 Razor Pages Contoso (10 marks)
 
