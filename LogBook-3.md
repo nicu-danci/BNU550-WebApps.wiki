@@ -61,11 +61,11 @@ Complete Step 1 of the ASP.NET Core Razor Pages tutorial here:
 
 [ASP.NET Core 6.0 Razor Pages Contoso Tutorial ](https://docs.microsoft.com/en-us/aspnet/core/data/ef-rp/intro?view=aspnetcore-6.0&tabs=visual-studio)
 
-Provide suitable evidence in the form of screenshots that you have:
-5. Successfully setup the ASP.NET core web app
-6. Configured a model
-7. Scaffolded the model 
-8. Initialised a database and seeded the database
+Provide suitable evidence in the form of screenshots that you have:<br>
+5. Successfully setup the ASP.NET core web app<br>
+6. Configured a model<br>
+7. Scaffolded the model <br>
+8. Initialised a database and seeded the database<br>
 
 Use test data where the first five student names are people you know.
 
