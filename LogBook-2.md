@@ -44,18 +44,17 @@ Implement a simple currency convertor script using Razor Pages.  You may hard-co
 
 ## Question 3 (2 markS)
 
-Explain the difference between client-side code and server-side code.
+Explain the difference between client-side code and server-side code.<br><br>
 
-Client-Side Technology is downloaded to the client machine and executed by the client browser using HTML and formatting languages i.e. CSS. This allows the user to see an interface and navigate. An example of a client-side scripting language is JavaScript.
+The client browser uses HTML and formatting languages like CSS to execute client-side technology that has been downloaded to the client system. The user may navigate and view an interface as a result. A client-side scripting language like JavaScript is an illustration. 
 
-Server-Side code or scripting is executed on a server and provides connectivity to the database. It implements the system's business logic and generates dynamic web pages. Examples of these languages are PHP, and Python.
+On a server, scripting or server-side code is run to give connectivity to the database. It creates dynamic Web pages and carries out the business logic of the system. 
 
-[INSERT ANSWER HERE]
+Python and PHP are two examples of these languages.
 
 ## Question 4 (2 marks)
-What is the purpose of a database in a web application?
+What is the purpose of a database in a web application?<br><br>
 
-A database is an organized collection of data stored and accessed electronically from a computer system therefore it is useful in web applications to be able to search, sort, filter, and present information based upon web requests from users. In the case of ASP scripts and .NET environment, you can retrieve, update, insert and delete records.
+The ability to search, sort, filter, and show information based on online requests from users is useful in web applications since a database is an ordered collection of data stored and accessible electronically through a computer system. Data updates, inputs, and removals can be obtained using ASP scripts and the.NET framework.
 
-[INSERT ANSWER HERE]
 
