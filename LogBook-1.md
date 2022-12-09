@@ -1,19 +1,19 @@
 # CO550 LogBook 1 (20%)
 
 ## Question 1 (12 marks) – Explain Git
-1. What is it?<br>
+1. What is it?<br><br>
 Git is a free distributed version control system (VCS), making it an effective tool for sharing, collaborating, and conveniently tracking changes on any set of files. These features facilitate a permanent work record and grant access to previous code versions. Additionally, it encourages and simplifies team collaboration for programmers working on the same project by permitting simultaneous and combined edits into a single source. <br><br>
-2. What is commit, push and pull<br>
+2. What is commit, push and pull<br><br>
 Committing and pushing are Git commands used for publishing local workstation repository content to a remote repository. The committed work can be reviewed before it is pushed to the remote and can function as a checkpoint or reminder (e.g. “Added a README with information about our project”) for future project changes necessary prior to network sharing. Once the commits are ready for publishing, the push command will upload all changes onto the remote repository where other programmers and Git users can review them.  
 When working with branches, the pull request enables peer feedback on future code changes. Once a pull request is initiated, the programmers can collaborate, debate and analyse proposed changes published to a branch in a repository on GitHub. Follow-up commits can then be submitted before work changes are merged into the base branch.<br><br>
 
-3. What is clone<br>
+3. What is clone<br><br>
 Git clone is a Git command line utility used to target and generate a copy of the specific repository. The git repository created onto a cloud can employ the clone command to make a local copy, then sync the two using Git. This facilitates bug fixes, file additions or deletions, and the pushing of larger commits. The editing tool may also be used as opposed to the GitHub UI. Cloning a repository also pulls down all the Git repository data, including all versions of every file and folder for the project. This is advantageous for project experimentation since it allows constant access to earlier versions.<br><br>
-4. What is branching<br>
+4. What is branching<br><br>
 Branching is a regular element of the development process in Git. Essentially, git branches are a link to a snapshot of repository changes. Regardless of size, any problem fix will create a new branch to include the changes. Branches may be used to separate work that isn't quite suitable for inclusion in the finished product, allowing experimentation with new concepts or new feature creation in a contained area of the repository. The Git flow branching strategy includes master and develops as the two main branches and feature, release, and hotfix as supporting branches with various intended uses.<br><br>
-5. What is a pull request<br>
+5. What is a pull request<br><br>
 Code review and merging are combined into a single collaborative process using pull requests. Once a feature or bug has been introduced or fixed, the developer starts the process of merging the changes into the upstream branch by creating a pull request. The code is then presented for examination and approval by additional team members before it is accepted. Pull requests allow collaboration review for prospective adjustments on any ongoing commits.<br><br>
-6. What is an Issue<br>
+6. What is an Issue<br><br>
 GitHub Issues is a pre-installed issue-tracking system that is available in all GitHub repositories. It’s commonly used as the project develops to report errors and ask for features. An issue can be linked to existing work in a pull request and will reflect the cross-reference for traceability and once the pull request merges, the linked issue automatically closes. Issues are a great way to track improvements or bugs and to keep track of all the open tasks due for further development. They also can be a useful tool when communicating on other open-source projects about ideas or defects. Bigger projects benefit from a project board that can store diverse issues and help to organize and prioritize the development. <br><br>
 
 
