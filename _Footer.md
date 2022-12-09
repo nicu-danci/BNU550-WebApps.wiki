@@ -1,1 +1,1 @@
-&copy; 2022 - Razor Currency Converter | Nicoara Valeriu Danci (22044127) |
+<b>&copy; 2022 | Nicoara Valeriu Danci (22044127) |</b>
