@@ -18,8 +18,19 @@ Provide suitable evidence in the form of screenshots that you have:
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+## [**Link to GitHub repository**](https://github.com/nicu-danci/RazorPagesMovie)
+
+
+<br>
+ <b>Home page</b> <br>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/rzpMovies.jpg" width="900"/> <br> <br>
+
+<br>
+ <b>Movie list</b> <br>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/rzpMovies.jpg" width="900"/> <br> <br>
+
+
+
 
  
 ## Task 2 MVC Movies (8 Marks)
