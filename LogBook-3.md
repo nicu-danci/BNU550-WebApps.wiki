@@ -27,7 +27,7 @@ Screenshot your code and working UI where appropriate
 
 <br>
  <b>Movie list</b> <br>
-<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/rzpMovies.jpg" width="900"/> <br> <br>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/rzpMovies2.jpg" width="900"/> <br> <br>
 
 
 
