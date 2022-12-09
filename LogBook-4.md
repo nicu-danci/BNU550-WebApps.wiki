@@ -16,6 +16,14 @@ Page templates, entity page templates, field page templates, and filter template
 Modify the Student Details page so that it shows the student details together with
 their enrolled course details on the one page/view
 
+
+## [**Link to GitHub repository RazorPages**](https://github.com/nicu-danci/RazorPagesContosoUniversity)
+
+
+<br>
+ <b>Student details</b> <br>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/rzpContoso3.jpg" width="900"/> <br> <br>
+
 [INSERT LINKT TO YOUR CODE REPOSITORY HERE] [INSERT YOUR SCREENSHOT HERE]
 
 ## Question 3 (4 marks) Overposting
