@@ -88,18 +88,25 @@ Complete Step 1 of the ASP.NET Core MVC Contoso tutorial here:
 
 [ASP.NET Core 6.0 MVC Contoso Tutorial](https://docs.microsoft.com/en-us/aspnet/core/data/ef-mvc/intro?view=aspnetcore-6.0)
 
-Provide suitable evidence in the form of screenshots that you have:
-5. Successfully setup the ASP.NET core web app
-6. Configured a model
-7. Scaffolded the model 
-8. Initialised a database and seeded the database 
+Provide suitable evidence in the form of screenshots that you have:<br>
+5. Successfully setup the ASP.NET core web app<br>
+6. Configured a model<br>
+7. Scaffolded the model <br>
+8. Initialised a database and seeded the database <br>
 
 Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
+## [**Link to GitHub repository**](https://github.com/nicu-danci/MVC_Contoso)
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+
+<br>
+ <b>Home page</b> <br>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/mvcContoso.jpg" width="900"/> <br> <br>
+
+<br>
+ <b>Students list</b> <br>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/mvpContoso2.jpg" width="900"/> <br> <br>
 
 ## Question 5 (1 mark)
 
