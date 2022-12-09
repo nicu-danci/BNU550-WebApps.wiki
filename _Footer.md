@@ -1,1 +1,1 @@
-<b>&copy; 2022 | Nicoara Valeriu Danci (22044127) |</b>
+<strong>&copy; 2022 | Nicoara Valeriu Danci (22044127) |</strong>
