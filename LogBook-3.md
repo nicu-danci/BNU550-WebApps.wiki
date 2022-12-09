@@ -71,8 +71,16 @@ Use test data where the first five student names are people you know.
 
 Screenshot your code and working UI where appropriate
 
-[INSERT A LINK TO YOUR GITHUB CODE HERE]
-[INSERT SCREENSHOTS HERE WHICH INCLUDE YOUR NAME]
+## [**Link to GitHub repository**](https://github.com/nicu-danci/RazorPagesContosoUniversity)
+
+
+<br>
+ <b>Home page</b> <br>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/rzpContoso.jpg" width="900"/> <br> <br>
+
+<br>
+ <b>Students list</b> <br>
+<img src="https://github.com/nicu-danci/BNU550-WebApps/blob/main/rzpContoso2.jpg" width="900"/> <br> <br>
 
 ## Task 4 MVC Contoso (10 marks)
 
